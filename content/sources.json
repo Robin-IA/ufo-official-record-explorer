@@ -1,0 +1,645 @@
+{
+ "_about": "Every source the story cites, keyed by the id used in story.md as [[id]]. tag: DL Democracy's Library (identifier matches the collection's search_collection scope), WB Wayback Machine capture of a government website, IA archive.org outside Democracy's Library. chapter is the chapter it is first cited in. note says what was read and how it was checked.",
+ "sources": {
+  "haines": {
+   "tag": "DL",
+   "chapter": 1,
+   "title": "Gerald K. Haines, “CIA’s Role in the Study of UFOs, 1947–90,” in Studies in Intelligence, Semiannual Unclassified Edition No. 1",
+   "date": "1997",
+   "holder": "CIA, issued through the Executive Office of the President; microfiche in Democracy's Library (pr-reports-president-usa)",
+   "url": "https://archive.org/details/pr-reports_prex-317997-1?q=%22CIA%27s+Role+in+the+Study+of+UFOs%22",
+   "note": "The whole article was read in the item's OCR text. Haines was the National Reconnaissance Office historian; the article draws on the CIA file review ordered in 1993. It is the backbone of Chapters 1–4.",
+   "short": "CIA history, 1997"
+  },
+  "bb-collection": {
+   "tag": "IA",
+   "chapter": 1,
+   "title": "Project Blue Book case files (NARA microfilm, one item per case)",
+   "date": "1947–1969",
+   "holder": "archive.org collection project-blue-book, uploaded by The Black Vault; the collection page is hidden from browsing but its items are searchable",
+   "url": "https://archive.org/details/project-blue-book",
+   "note": "10,764 items, listed with the scrape API on December 9, 2026. Item titles give year, month and place; the year counts on the home page come from these titles.",
+   "short": "Blue Book files"
+  },
+  "bb-rainier": {
+   "tag": "IA",
+   "chapter": 1,
+   "title": "Project Blue Book case file, Mount Rainier, Washington (titled “Mt Rainer”)",
+   "date": "June 1947",
+   "holder": "project-blue-book",
+   "url": "https://archive.org/details/1947-06-9668731-Mt-Rainer-Washington",
+   "note": "Identified from the item title only.",
+   "short": "Blue Book, Mt. Rainier"
+  },
+  "bb-tremonton": {
+   "tag": "IA",
+   "chapter": 2,
+   "title": "Project Blue Book case file, Tremonton, Utah",
+   "date": "July 1952",
+   "holder": "project-blue-book",
+   "url": "https://archive.org/details/1952-07-7273984-Tremonton-Utah-1377-",
+   "note": "Identified from the item title only.",
+   "short": "Blue Book, Tremonton"
+  },
+  "bb-greatfalls": {
+   "tag": "IA",
+   "chapter": 2,
+   "title": "Project Blue Book case file, Great Falls, Montana",
+   "date": "August 1950",
+   "holder": "project-blue-book",
+   "url": "https://archive.org/details/1950-08-7273442-GreatFalls-Montana-792-",
+   "note": "Identified from the item title only.",
+   "short": "Blue Book, Great Falls"
+  },
+  "bb-levelland": {
+   "tag": "IA",
+   "chapter": 2,
+   "title": "Project Blue Book case file, Levelland, Texas",
+   "date": "November 1957",
+   "holder": "project-blue-book",
+   "url": "https://archive.org/details/1957-11-6781581-Levelland-Texas",
+   "note": "Identified from the item title only.",
+   "short": "Blue Book, Levelland"
+  },
+  "bb-socorro": {
+   "tag": "IA",
+   "chapter": 2,
+   "title": "Project Blue Book case file, Socorro, New Mexico",
+   "date": "April 1964",
+   "holder": "project-blue-book",
+   "url": "https://archive.org/details/1964-04-6977589-Socorro-NewMexico-8766-",
+   "note": "Identified from the item title only.",
+   "short": "Blue Book, Socorro"
+  },
+  "bb-michigan": {
+   "tag": "IA",
+   "chapter": 3,
+   "title": "Project Blue Book case file, Southern Michigan",
+   "date": "March 1966",
+   "holder": "project-blue-book",
+   "url": "https://archive.org/details/1966-03-8671584-SOUTHERNMICHIGAN",
+   "note": "Identified from the item title only.",
+   "short": "Blue Book, Michigan"
+  },
+  "bb-last": {
+   "tag": "IA",
+   "chapter": 3,
+   "title": "Project Blue Book case file, Hartsdale, New York",
+   "date": "December 1969",
+   "holder": "project-blue-book",
+   "url": "https://archive.org/details/1969-12-7446591-Hartsdale-NewYork",
+   "note": "One of the two latest-dated files in the collection (December 1969). Identified from the item title only.",
+   "short": "Blue Book, Dec. 1969"
+  },
+  "nara-samford": {
+   "tag": "IA",
+   "chapter": 1,
+   "title": "Maj. Gen. John A. Samford’s statement on “flying saucers,” Pentagon (newsreel)",
+   "date": "July 31, 1952 (production date)",
+   "holder": "National Archives, RG 111, Army Library Copy Collection; copy from NARA's YouTube channel (us-national-archives-youtube)",
+   "url": "https://archive.org/details/yt_4-MbGYAv7Cg",
+   "note": "NARA's description and shot list read: Samford, Air Force intelligence chief, says investigating anything in the air that might threaten the nation is an Air Force obligation.",
+   "short": "NARA film, 1952"
+  },
+  "nara-luke": {
+   "tag": "IA",
+   "chapter": 2,
+   "title": "Luke Air Force Base, Arizona, March 3, 1953 (Project Blue Book Motion Picture Films)",
+   "date": "1953",
+   "holder": "National Archives, RG 341; copy from NARA's YouTube channel",
+   "url": "https://archive.org/details/yt_sucTfEK_F14",
+   "note": "NARA's description names the series Project Blue Book Motion Picture Films, compiled 1950–1966.",
+   "short": "NARA film, 1953"
+  },
+  "nara-1966": {
+   "tag": "IA",
+   "chapter": 3,
+   "title": "UFO Interview, 1966 (Air Force film)",
+   "date": "1966",
+   "holder": "National Archives, RG 342; copy from NARA's YouTube channel",
+   "url": "https://archive.org/details/yt_UlmwakUTo3M",
+   "note": "Description read; the film itself was not reviewed.",
+   "short": "NARA film, 1966"
+  },
+  "nara-anderson": {
+   "tag": "IA",
+   "chapter": 4,
+   "title": "Interview of Gerald Anderson, July 24, 1991 (“The Roswell Reports” source files)",
+   "date": "1991",
+   "holder": "National Archives, RG 341, Moving Images Relating to “The Roswell Reports” Source Data Research Files; copy from NARA's YouTube channel",
+   "url": "https://archive.org/details/yt_ivaWnbKsBkM",
+   "note": "Description read; the series is the Air Force research files behind the Roswell reports.",
+   "short": "NARA film, 1991"
+  },
+  "cia-robertson": {
+   "tag": "IA",
+   "chapter": 2,
+   "title": "Report of Meetings of Scientific Advisory Panel on Unidentified Flying Objects Convened by Office of Scientific Intelligence, CIA, January 14–18, 1953 (the Durant report on the Robertson Panel)",
+   "date": "1953; released 2013",
+   "holder": "CIA Reading Room mirror (ciareadingroom)",
+   "url": "https://archive.org/details/cia-readingroom-document-cia-rdp79b00752a000300100010-4",
+   "note": "Title, date and table of contents read in the item description (“Approved For Release 2013/06/26”).",
+   "short": "Robertson Panel record"
+  },
+  "cia-nicap": {
+   "tag": "IA",
+   "chapter": 2,
+   "title": "The National Investigations Committee on Aerial Phenomena (NICAP), CIA file copy",
+   "date": "1964",
+   "holder": "CIA collection mirror (cia-collection)",
+   "url": "https://archive.org/details/CIA-RDP81R00560R000100010001-0",
+   "note": "A NICAP publication kept in CIA files; identified from title and first page.",
+   "short": "CIA file, NICAP"
+  },
+  "condon-1": {
+   "tag": "IA",
+   "chapter": 3,
+   "title": "Scientific Study of Unidentified Flying Objects, Volume 1 (the Condon Report), DTIC AD0680975",
+   "date": "1969",
+   "holder": "Defense Technical Information Center copy (dticarchive)",
+   "url": "https://archive.org/details/DTIC_AD0680975",
+   "note": "Volume 1 holds the conclusions and recommendations and the summary. Volumes 2 and 3 are DTIC_AD0680976 and DTIC_AD0680977.",
+   "short": "Condon Report"
+  },
+  "nas-review": {
+   "tag": "IA",
+   "chapter": 3,
+   "title": "Review of the University of Colorado Report on Unidentified Flying Objects by a Panel of the National Academy of Sciences, DTIC AD0688541",
+   "date": "1969",
+   "holder": "Defense Technical Information Center copy (dticarchive)",
+   "url": "https://archive.org/details/DTIC_AD0688541",
+   "note": "The DTIC abstract was read: the panel concurs with the Colorado report and calls extraterrestrial visitation the least likely explanation.",
+   "short": "NAS review"
+  },
+  "af-factsheet": {
+   "tag": "IA",
+   "chapter": 3,
+   "title": "USAF Fact Sheet 95-03, Unidentified Flying Objects and Air Force Project Blue Book",
+   "date": "June 1995",
+   "holder": "Project Gutenberg ebook on archive.org (gutenberg)",
+   "url": "https://archive.org/details/usaffactsheetuni25674gut",
+   "note": "The whole fact sheet was read. The same fact sheet was on af.mil; see the Wayback captures.",
+   "short": "Air Force fact sheet"
+  },
+  "dtic-roswell-1995": {
+   "tag": "IA",
+   "chapter": 4,
+   "title": "The Roswell Report: Fact versus Fiction in the New Mexico Desert, DTIC ADA326148",
+   "date": "1995",
+   "holder": "Defense Technical Information Center copy (dticarchive)",
+   "url": "https://archive.org/details/DTIC_ADA326148",
+   "note": "DTIC abstract read.",
+   "short": "Roswell Report, 1995"
+  },
+  "dtic-roswell-1997": {
+   "tag": "IA",
+   "chapter": 4,
+   "title": "The Roswell Report: Case Closed, DTIC ADA326147",
+   "date": "1997",
+   "holder": "Defense Technical Information Center copy (dticarchive)",
+   "url": "https://archive.org/details/DTIC_ADA326147",
+   "note": "DTIC abstract read (it summarizes the July 1994 report).",
+   "short": "Roswell Report, 1997"
+  },
+  "ia-fbi": {
+   "tag": "IA",
+   "chapter": 4,
+   "title": "FBI UFO files (copy of the FBI Vault release)",
+   "date": "",
+   "holder": "nsia-fbi-files, uploaded by The Black Vault",
+   "url": "https://archive.org/details/FBIUFO",
+   "note": "Checked that the item exists; not read.",
+   "short": "FBI UFO files"
+  },
+  "ia-nsa": {
+   "tag": "IA",
+   "chapter": 4,
+   "title": "NSA UFO files (copy of the NSA release)",
+   "date": "",
+   "holder": "nsa-archive, uploaded by The Black Vault",
+   "url": "https://archive.org/details/NSAUFO",
+   "note": "Checked that the item exists; not read.",
+   "short": "NSA UFO files"
+  },
+  "cd-1966-05": {
+   "tag": "DL",
+   "chapter": 3,
+   "title": "Commanders Digest, Vol. 2, No. 42",
+   "date": "May 25, 1966",
+   "holder": "Department of Defense; sim_microfilm, Government Documents",
+   "url": "https://archive.org/details/sim_commanders-digest_1966-05-25_2_42",
+   "note": "OCR read: the Air Force is strengthening scientific study of UFO reports; its Scientific Advisory Board recommends independent scientists and finds no evidence of a threat.",
+   "short": "Commanders Digest, May 1966"
+  },
+  "cd-1966-10": {
+   "tag": "DL",
+   "chapter": 3,
+   "title": "Commanders Digest, Vol. 2, No. 84: “Air Force Contracts for UFO Investigations”",
+   "date": "October 19, 1966",
+   "holder": "Department of Defense; sim_microfilm, Government Documents",
+   "url": "https://archive.org/details/sim_commanders-digest_1966-10-19_2_84",
+   "note": "OCR read.",
+   "short": "Commanders Digest, Oct. 1966"
+  },
+  "cd-1966-11": {
+   "tag": "DL",
+   "chapter": 3,
+   "title": "Commanders Digest, Vol. 2, No. 88, “Washington Memos”",
+   "date": "November 2, 1966",
+   "holder": "Department of Defense; sim_microfilm, Government Documents",
+   "url": "https://archive.org/details/sim_commanders-digest_1966-11-02_2_88",
+   "note": "OCR read: AFR 80-17 replaces AFR 200-2.",
+   "short": "Commanders Digest, Nov. 1966"
+  },
+  "cr-1959": {
+   "tag": "DL",
+   "chapter": 2,
+   "title": "Congressional Record, Appendix, p. A6685: “Pressing for Flying Saucer Inquiry,” extension of remarks of Rep. Edgar W. Hiestand",
+   "date": "July 15, 1959",
+   "holder": "Journals and Records of the 86th Congress (us_congress_86), 1959 part 25",
+   "url": "https://archive.org/details/us_congress_86/congressional-record-1959-pt25?q=%22flying+saucer+inquiry%22",
+   "note": "OCR read.",
+   "short": "Cong. Record, 1959"
+  },
+  "cr-1966": {
+   "tag": "DL",
+   "chapter": 3,
+   "title": "Congressional Record, Daily Digest: Committee on Armed Services, open session on unidentified flying objects",
+   "date": "April 5, 1966",
+   "holder": "Journals and Records of the 89th Congress (us_congress_89), 1966 part 23",
+   "url": "https://archive.org/details/us_congress_89/congressional-record-1966-pt23?q=%22unidentified+flying+objects%22",
+   "note": "OCR read: witnesses Dr. J. Allen Hynek (spelled “Hyneck”), consultant to Project Blue Book; Air Force Secretary Harold Brown; Gen. John P. McConnell.",
+   "short": "Cong. Record, 1966"
+  },
+  "cr-1967": {
+   "tag": "DL",
+   "chapter": 3,
+   "title": "Congressional Record: “Unidentified Flying Objects,” extension of remarks of Sen. Robert F. Kennedy, inserting J. Allen Hynek’s “White Paper on UFO’s”",
+   "date": "May 25, 1967",
+   "holder": "Journals and Records of the 90th Congress (us_congress_90), 1967 part 34",
+   "url": "https://archive.org/details/us_congress_90/congressional-record-1967-pt34?q=%22white+paper+on+UFO%22",
+   "note": "OCR read.",
+   "short": "Cong. Record, 1967"
+  },
+  "cr-1968": {
+   "tag": "DL",
+   "chapter": 3,
+   "title": "Congressional Record, House, p. 11043: “Financing of Project to Study Unidentified Flying Objects,” Rep. J. Edward Roush",
+   "date": "April 30, 1968",
+   "holder": "Journals and Records of the 90th Congress (us_congress_90), 1968 part 9",
+   "url": "https://archive.org/details/us_congress_90/congressional-record-1968-pt9?q=%22unidentified+flying+objects%22",
+   "note": "OCR read.",
+   "short": "Cong. Record, 1968"
+  },
+  "cr-1969": {
+   "tag": "DL",
+   "chapter": 3,
+   "title": "Congressional Record, House, p. 374: “Wishing Away the UFO Problem,” Rep. William F. Ryan",
+   "date": "January 9, 1969",
+   "holder": "Journals and Records of the 91st Congress (us_congress_91), 1969 part 1",
+   "url": "https://archive.org/details/us_congress_91/congressional-record-1969-pt1?q=%22UFO+problem%22",
+   "note": "OCR read.",
+   "short": "Cong. Record, 1969"
+  },
+  "aur-1976": {
+   "tag": "DL",
+   "chapter": 4,
+   "title": "Air University Review, Vol. 27, No. 3, review of David Michael Jacobs’s The UFO Controversy in America",
+   "date": "March–April 1976",
+   "holder": "U.S. Air Force; sim_microfilm, Government Documents",
+   "url": "https://archive.org/details/sim_air-university-review_march-april-1976_27_3",
+   "note": "OCR of the review read.",
+   "short": "Air University Review"
+  },
+  "lc-1976": {
+   "tag": "DL",
+   "chapter": 4,
+   "title": "Kay Rodgers, comp., Unidentified Flying Objects: A Selected Bibliography (Library of Congress, Science and Technology Division)",
+   "date": "1976",
+   "holder": "ERIC microfiche (eric-microfiche), ED 138 464",
+   "url": "https://archive.org/details/micro_IA41153110_0687",
+   "note": "Abstract and opening read.",
+   "short": "LC bibliography, 1976"
+  },
+  "lc-1991": {
+   "tag": "DL",
+   "chapter": 4,
+   "title": "Unidentified Flying Objects (UFOs), LC Science Tracer Bullet TB 91-1",
+   "date": "September 1991",
+   "holder": "ERIC microfiche (eric-microfiche)",
+   "url": "https://archive.org/details/micro_IA41153533_0486",
+   "note": "Abstract and opening read; it lists Library of Congress subject headings and notes that older entries may be under FLYING SAUCERS.",
+   "short": "LC Tracer Bullet"
+  },
+  "eric-1973": {
+   "tag": "DL",
+   "chapter": 4,
+   "title": "Communication Arts: A Tentative Curriculum Guide for English 7–12",
+   "date": "1973",
+   "holder": "ERIC microfiche (eric-microfiche)",
+   "url": "https://archive.org/details/micro_IA41153127_0155",
+   "note": "Seen in a full-text search hit: students use newspaper accounts of UFOs to write their own.",
+   "short": "ERIC guide, 1973"
+  },
+  "eric-1985": {
+   "tag": "DL",
+   "chapter": 4,
+   "title": "Astronomy Education Materials Resource Guide, Third Edition",
+   "date": "1985",
+   "holder": "ERIC microfiche (eric-microfiche)",
+   "url": "https://archive.org/details/micro_IA41153339_0509",
+   "note": "Seen in a full-text search hit: lists “Dispelling the Myths About Unidentified Flying Objects (UFO’s)”.",
+   "short": "ERIC guide, 1985"
+  },
+  "caus-nsa": {
+   "tag": "DL",
+   "chapter": 4,
+   "title": "Citizens Against UFO Secrecy v. National Security Agency, Petition for a Writ of Certiorari, No. 81-1457",
+   "date": "filed February 2, 1982",
+   "holder": "U.S. Supreme Court records and briefs (us-supreme-court)",
+   "url": "https://archive.org/details/micro_IA40385008_1205",
+   "note": "Questions presented and statement of the case read.",
+   "short": "CAUS v. NSA"
+  },
+  "jprs-1981": {
+   "tag": "DL",
+   "chapter": 4,
+   "title": "JPRS, China Report: Science and Technology No. 79, with “Preliminary Survey of Unidentified Aerial Phenomena in China”",
+   "date": "January 26, 1981",
+   "holder": "Joint Publications Research Service (jprs-reports)",
+   "url": "https://archive.org/details/jprs-report_jprs-77236",
+   "note": "Seen in a full-text search hit (the title in the contents).",
+   "short": "JPRS, 1981"
+  },
+  "fbis-1980": {
+   "tag": "DL",
+   "chapter": 4,
+   "title": "FBIS Daily Report: South Asia, Vol. VIII No. 193",
+   "date": "October 2, 1980",
+   "holder": "Foreign Broadcast Information Service (us-fbis)",
+   "url": "https://archive.org/details/micro_IA1176911_0745",
+   "note": "Seen in a full-text search hit: Iranian guns in action to “pursue unidentified flying objects.”",
+   "short": "FBIS, 1980"
+  },
+  "fbis-1984": {
+   "tag": "DL",
+   "chapter": 4,
+   "title": "FBIS Daily Report: Soviet Union, Vol. III No. 114",
+   "date": "June 12, 1984",
+   "holder": "Foreign Broadcast Information Service (us-fbis)",
+   "url": "https://archive.org/details/micro_IA1176914_0513",
+   "note": "Seen in a full-text search hit: contents entry “Interviewed on UFO Sightings” from Trud, May 29.",
+   "short": "FBIS, 1984"
+  },
+  "sgr-1995": {
+   "tag": "DL",
+   "chapter": 4,
+   "title": "Science & Government Report, Vol. 25, No. 14, on GAO/NSIAD-95-187",
+   "date": "September 15, 1995",
+   "holder": "sim_microfilm, Government Documents",
+   "url": "https://archive.org/details/sim_science-and-government-report_1995-09-15_25_14",
+   "note": "OCR of the notice read.",
+   "short": "Science & Gov. Report"
+  },
+  "wb-haines": {
+   "tag": "WB",
+   "chapter": 4,
+   "title": "Haines, “CIA’s Role in the Study of UFOs, 1947–90,” on cia.gov (Center for the Study of Intelligence)",
+   "date": "captured August 24, 2000",
+   "holder": "cia.gov",
+   "url": "https://web.archive.org/web/20000824044512/http://www.cia.gov/csi/studies/97unclass/ufo.html",
+   "note": "Capture located with the Wayback availability API (status 200). The text was read in the DL copy.",
+   "short": "cia.gov, 2000"
+  },
+  "wb-af-2010": {
+   "tag": "WB",
+   "chapter": 3,
+   "title": "Air Force fact sheet, Unidentified Flying Objects and Air Force Project Blue Book (af.mil, factsheet.asp?id=188)",
+   "date": "captured April 7, 2010",
+   "holder": "af.mil",
+   "url": "https://web.archive.org/web/20100407074633/https://www.af.mil/information/factsheets/factsheet.asp?id=188",
+   "note": "Capture located with the availability API (status 200). Text read in the Gutenberg copy of Fact Sheet 95-03.",
+   "short": "af.mil, 2010"
+  },
+  "wb-af-2017": {
+   "tag": "WB",
+   "chapter": 4,
+   "title": "Air Force fact sheet, Unidentified Flying Objects and Air Force Project Blue Book (af.mil, current address)",
+   "date": "captured July 9, 2017",
+   "holder": "af.mil",
+   "url": "https://web.archive.org/web/20170709082600/https://www.af.mil/About-Us/Fact-Sheets/Display/Article/104590/unidentified-flying-objects-and-air-force-project-blue-book/",
+   "note": "Capture located with the availability API (status 200).",
+   "short": "af.mil, 2017"
+  },
+  "wb-nara-bb": {
+   "tag": "WB",
+   "chapter": 4,
+   "title": "National Archives, “Unidentified Flying Objects – Project BLUE BOOK” research page",
+   "date": "captured January 12, 2016",
+   "holder": "archives.gov",
+   "url": "https://web.archive.org/web/20160112045332/https://www.archives.gov/research/military/air-force/ufos.html",
+   "note": "Capture located with the availability API (status 200).",
+   "short": "archives.gov"
+  },
+  "wb-gao": {
+   "tag": "WB",
+   "chapter": 4,
+   "title": "GAO, Government Records: Results of a Search for Records Concerning the 1947 Crash Near Roswell, New Mexico (GAO/NSIAD-95-187)",
+   "date": "captured December 11, 2008",
+   "holder": "gao.gov",
+   "url": "https://web.archive.org/web/20081211144332/https://www.gao.gov/archive/1995/ns95187.pdf",
+   "note": "Capture located with the availability API (status 200). Findings read in Science & Government Report.",
+   "short": "gao.gov"
+  },
+  "wb-lc-tb": {
+   "tag": "WB",
+   "chapter": 4,
+   "title": "Library of Congress Science Tracer Bullet on UFOs, web edition",
+   "date": "captured December 9, 2004",
+   "holder": "loc.gov",
+   "url": "https://web.archive.org/web/20041209000333/http://www.loc.gov/rr/scitech/tracer-bullets/ufostb.html",
+   "note": "Capture located with the availability API (status 200).",
+   "short": "loc.gov"
+  },
+  "wb-fbi": {
+   "tag": "WB",
+   "chapter": 4,
+   "title": "FBI Vault, “UFO”",
+   "date": "captured May 1, 2011",
+   "holder": "vault.fbi.gov",
+   "url": "https://web.archive.org/web/20110501174404/https://vault.fbi.gov/UFO",
+   "note": "Capture located with the availability API (status 200).",
+   "short": "FBI Vault"
+  },
+  "wb-fbi-roswell": {
+   "tag": "WB",
+   "chapter": 4,
+   "title": "FBI Vault, “Roswell UFO”",
+   "date": "captured May 1, 2011",
+   "holder": "vault.fbi.gov",
+   "url": "https://web.archive.org/web/20110501172820/https://vault.fbi.gov/Roswell%20UFO",
+   "note": "Capture located with the availability API (status 200).",
+   "short": "FBI Vault, Roswell"
+  },
+  "wb-nsa": {
+   "tag": "WB",
+   "chapter": 4,
+   "title": "NSA, declassified documents: UFO",
+   "date": "captured December 19, 2016",
+   "holder": "nsa.gov",
+   "url": "https://web.archive.org/web/20161219151013/https://www.nsa.gov/news-features/declassified-documents/ufo/",
+   "note": "Capture located with the availability API (status 200).",
+   "short": "nsa.gov"
+  },
+  "wb-cia-2013": {
+   "tag": "WB",
+   "chapter": 4,
+   "title": "CIA FOIA Reading Room collection, “UFOs: Fact or Fiction?”",
+   "date": "captured February 16, 2013",
+   "holder": "foia.cia.gov",
+   "url": "https://web.archive.org/web/20130216033726/https://www.foia.cia.gov/collection/ufos-fact-or-fiction",
+   "note": "Capture located with the availability API (status 200).",
+   "short": "foia.cia.gov"
+  },
+  "wb-dod-2020": {
+   "tag": "WB",
+   "chapter": 5,
+   "title": "Department of Defense, “Statement by the Department of Defense on the Release of Historical Navy Videos”",
+   "date": "April 27, 2020; captured April 28, 2020",
+   "holder": "defense.gov",
+   "url": "https://web.archive.org/web/20200428203315/https://www.defense.gov/Newsroom/Releases/Release/Article/2165713/statement-by-the-department-of-defense-on-the-release-of-historical-navy-videos/",
+   "note": "Capture located with the availability API (status 200). The statement's wording was checked against news reports quoting it.",
+   "short": "defense.gov, 2020"
+  },
+  "wb-navair": {
+   "tag": "WB",
+   "chapter": 5,
+   "title": "Naval Air Systems Command, FOIA reading room documents",
+   "date": "captured April 28, 2020",
+   "holder": "navair.navy.mil",
+   "url": "https://web.archive.org/web/20200428010809/https://www.navair.navy.mil/foia/documents",
+   "note": "Capture located with the availability API (status 200).",
+   "short": "navair.navy.mil"
+  },
+  "wb-uaptf": {
+   "tag": "WB",
+   "chapter": 5,
+   "title": "Department of Defense, “Establishment of Unidentified Aerial Phenomena Task Force”",
+   "date": "captured August 15, 2020",
+   "holder": "defense.gov",
+   "url": "https://web.archive.org/web/20200815182442/https://www.defense.gov/Newsroom/Releases/Release/Article/2314065/establishment-of-unidentified-aerial-phenomena-task-force/",
+   "note": "Capture located with the availability API (status 200); cited for the title and date.",
+   "short": "defense.gov, UAPTF"
+  },
+  "wb-dni-2021": {
+   "tag": "WB",
+   "chapter": 5,
+   "title": "Office of the Director of National Intelligence, Preliminary Assessment: Unidentified Aerial Phenomena",
+   "date": "June 25, 2021; captured June 26, 2021",
+   "holder": "dni.gov",
+   "url": "https://web.archive.org/web/20210626202133/https://www.dni.gov/files/ODNI/documents/assessments/Prelimary-Assessment-UAP-20210625.pdf",
+   "note": "Capture located with the availability API (status 200). The document was read at archive.dni.gov, where dni.gov now redirects it.",
+   "short": "dni.gov, 2021"
+  },
+  "wb-house-2022": {
+   "tag": "WB",
+   "chapter": 5,
+   "title": "House Permanent Select Committee on Intelligence, Subcommittee on Counterterrorism, Counterintelligence, and Counterproliferation: “Unidentified Aerial Phenomena (Open and Closed)”",
+   "date": "May 17, 2022; captured May 17, 2022",
+   "holder": "docs.house.gov",
+   "url": "https://web.archive.org/web/20220517115705/https://docs.house.gov/Committee/Calendar/ByEvent.aspx?EventID=114761",
+   "note": "Capture located with the availability API (status 200); the live page was read.",
+   "short": "house.gov, 2022"
+  },
+  "wb-aaro-2022": {
+   "tag": "WB",
+   "chapter": 5,
+   "title": "Department of Defense, “DoD Announces the Establishment of the All-domain Anomaly Resolution Office”",
+   "date": "July 20, 2022; captured July 22, 2022",
+   "holder": "defense.gov",
+   "url": "https://web.archive.org/web/20220722000807/https://www.defense.gov/News/Releases/Release/Article/3100053/dod-announces-the-establishment-of-the-all-domain-anomaly-resolution-office/",
+   "note": "Capture located with the availability API (status 200).",
+   "short": "defense.gov, AARO"
+  },
+  "wb-aaro-memo": {
+   "tag": "WB",
+   "chapter": 5,
+   "title": "Deputy Secretary of Defense Kathleen Hicks, memorandum “Establishment of the All-domain Anomaly Resolution Office”",
+   "date": "July 15, 2022; captured July 21, 2022",
+   "holder": "media.defense.gov",
+   "url": "https://web.archive.org/web/20220721042430/https://media.defense.gov/2022/Jul/20/2003039074/-1/-1/1/ESTABLISHMENT-OF-THE-ALL-DOMAIN-ANOMALY-RESOLUTION-OFFICE.PDF",
+   "note": "Capture located with the availability API (status 200); the memo's opening was read in a search result from media.defense.gov.",
+   "short": "Hicks memo"
+  },
+  "wb-dni-2022": {
+   "tag": "WB",
+   "chapter": 5,
+   "title": "ODNI, 2022 Annual Report on Unidentified Aerial Phenomena",
+   "date": "January 2023; captured February 4, 2023",
+   "holder": "dni.gov",
+   "url": "https://web.archive.org/web/20230204053148/https://www.dni.gov/files/ODNI/documents/assessments/Unclassified-2022-Annual-Report-UAP.pdf",
+   "note": "Capture located with the availability API (status 200). The document was read at archive.dni.gov.",
+   "short": "dni.gov, 2023"
+  },
+  "wb-nasa": {
+   "tag": "WB",
+   "chapter": 5,
+   "title": "NASA Science, “Unidentified Anomalous Phenomena”",
+   "date": "captured September 16, 2023",
+   "holder": "science.nasa.gov",
+   "url": "https://web.archive.org/web/20230916092920/https://science.nasa.gov/uap/",
+   "note": "Capture located with the availability API (status 200); the live page was read.",
+   "short": "nasa.gov"
+  },
+  "wb-nasa-report": {
+   "tag": "WB",
+   "chapter": 5,
+   "title": "NASA, UAP Independent Study Team Final Report",
+   "date": "September 14, 2023; captured October 20, 2023",
+   "holder": "smd-cms.nasa.gov",
+   "url": "https://web.archive.org/web/20231020111556/https://smd-cms.nasa.gov/wp-content/uploads/2023/09/uap-independent-study-team-final-report.pdf",
+   "note": "Capture located with the availability API (status 200).",
+   "short": "NASA report"
+  },
+  "wb-oversight-2023": {
+   "tag": "WB",
+   "chapter": 5,
+   "title": "House Committee on Oversight and Accountability, “Unidentified Anomalous Phenomena: Implications on National Security, Public Safety, and Government Transparency”",
+   "date": "July 26, 2023; captured August 2, 2023",
+   "holder": "oversight.house.gov",
+   "url": "https://web.archive.org/web/20230802002157/https://oversight.house.gov/hearing/unidentified-anomalous-phenomena-implications-on-national-security-public-safety-and-government-transparency/",
+   "note": "Capture located with the availability API (status 200); the live page was read for date and witnesses.",
+   "short": "oversight.house.gov"
+  },
+  "wb-hrr": {
+   "tag": "WB",
+   "chapter": 5,
+   "title": "AARO, Report on the Historical Record of U.S. Government Involvement with Unidentified Anomalous Phenomena (UAP), Volume I",
+   "date": "March 8, 2024; captured March 29, 2024",
+   "holder": "media.defense.gov",
+   "url": "https://web.archive.org/web/20240329050910/https://media.defense.gov/2024/Mar/08/2003409233/-1/-1/0/DOPSR-CLEARED-508-COMPLIANT-HRRV1-08-MAR-2024-FINAL.PDF",
+   "note": "Capture located with the availability API (status 200). Findings checked against news reports quoting the executive summary; the PDF itself was not read here.",
+   "short": "AARO report, 2024"
+  },
+  "wb-aaro": {
+   "tag": "WB",
+   "chapter": 5,
+   "title": "All-domain Anomaly Resolution Office home page",
+   "date": "captured March 1, 2024",
+   "holder": "aaro.mil",
+   "url": "https://web.archive.org/web/20240301170747/https://www.aaro.mil/",
+   "note": "Capture located with the availability API (status 200).",
+   "short": "aaro.mil"
+  },
+  "wb-nara-uap": {
+   "tag": "WB",
+   "chapter": 5,
+   "title": "National Archives, “Unidentified Anomalous Phenomena (UAP)” records collection page",
+   "date": "captured December 22, 2024",
+   "holder": "archives.gov",
+   "url": "https://web.archive.org/web/20241222234711/https://www.archives.gov/research/topics/uaps",
+   "note": "Capture located with the availability API (status 200); the live page was read.",
+   "short": "archives.gov, UAP"
+  }
+ }
+}

@@ -1,0 +1,17 @@
+## The arguments
+
+The official record has been argued over from the first report. These are the arguments the story covers, each with its sources, without settling them.
+
+- **Secrecy.** The CIA studied UFOs in 1952–53 and chose to hide its interest, kept its sponsorship of the Robertson Panel secret, and refused for years to release the panel's full report. Its own historian concluded that this concealment "contributed greatly to later charges of a CIA conspiracy and coverup" [[haines]]. [Read it in the story](chapter-2.html#the-robertson-panel).
+- **The spy planes.** Many 1950s and 1960s sightings were U-2 and OXCART flights, and the Air Force could not say so. Haines calls the statements made to cover them "misleading and deceptive" [[haines]]. [Read it in the story](chapter-2-2.html#spy-planes-and-saucers).
+- **The Colorado project.** Members of Congress questioned the Condon study before and after it reported: Rep. Roush over the *Look* article in 1968 [[cr-1968]], Rep. Ryan over its conclusions and its advice to teachers in 1969 [[cr-1969]]. The National Academy of Sciences backed it [[nas-review]]. [Read it in the story](chapter-3-3.html#the-condon-report).
+- **The files.** Ground Saucer Watch and Citizens Against UFO Secrecy went to court for CIA and NSA records in 1977–82; the CIA released most of its documents, and NSA withheld all of the 135 it acknowledged [[haines]] [[caus-nsa]]. [Read it in the story](chapter-4-2.html#suing-for-the-files).
+- **Roswell.** The Air Force traced the 1947 debris to Project MOGUL; the GAO found the same pointer in Pentagon records but also found that some records had been destroyed, which Rep. Schiff stressed [[sgr-1995]] [[dtic-roswell-1997]]. [Read it in the story](chapter-4-4.html#roswell-reopened).
+- **Hidden programs.** A witness before the House Oversight Committee in 2023 was a former member of the UAP Task Force [[wb-oversight-2023]]; AARO's 2024 historical review found no evidence of programs reverse-engineering extraterrestrial technology [[wb-hrr]]. [Read it in the story](chapter-5-3.html#congress-asks-again).
+
+## Where the sources disagree
+
+- **What the Colorado contract cost.** $300,000 (*Commanders Digest*, October 1966) [[cd-1966-10]]; $325,000 for an 18-month study (Haines, 1997) [[haines]]. Rep. Roush called it a "$500,000 project" in April 1968, by which time the contract may have grown [[cr-1968]].
+- **When the Condon Report came out.** Rep. Ryan told the House on January 9, 1969, that the Air Force "has now released" it [[cr-1969]]; Haines dates the release to April 1969 [[haines]]. The National Academy of Sciences review is dated January 8, 1969 [[nas-review]].
+- **When Blue Book began.** The Air Force fact sheet says the Air Force "investigated Unidentified Flying Objects under Project Blue Book" from 1947 to 1969 [[af-factsheet]]; Haines says Blue Book was ordered in 1952, after Projects SIGN and GRUDGE [[haines]]. The case files on archive.org begin in 1947, and the Air Force sent the records of SIGN and GRUDGE to the Archives together with Blue Book's [[aur-1976]] [[bb-collection]].
+- **How many cases.** The Air Force counted 12,618 sightings reported to Blue Book [[af-factsheet]]; the collection on archive.org holds 10,764 case items, 248 of them with no year in the title [[bb-collection]]. These are not in conflict: the archive.org items are one microfilm copy, one item per case file, not the Air Force's tally.
